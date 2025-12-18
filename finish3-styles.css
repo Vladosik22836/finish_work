@@ -1,0 +1,273 @@
+/* ================== TABLET ================== */
+@media (max-width: 1024px) {
+
+    .logo-text {
+        margin-left: 0;
+        font-size: 38px;
+    }
+
+    .products {
+        gap: 16px;
+    }
+
+    .product {
+        width: 48%;
+    }
+
+    .stories-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .footer-top {
+        flex-direction: column;
+        gap: 50px;
+    }
+}
+
+/* ================== MOBILE ================== */
+@media (max-width: 768px) {
+
+    /* NAVBAR */
+    .navbar {
+        height: 60px;
+        padding: 0 16px;
+    }
+
+    .logo {
+        position: absolute;
+        left: 50%;
+        transform: translateX(-50%);
+    }
+
+    .logo-text {
+        font-size: 32px;
+    }
+
+    /* HERO */
+    .hero {
+        height: 80vh;
+    }
+
+    .hero-content h1 {
+        font-size: 30px;
+        line-height: 1.2;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+    }
+
+    .btn.dark {
+        width: 100%;
+    }
+
+    /* FAVORITES */
+    .products {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .product {
+        width: 100%;
+    }
+
+    /* CATEGORY */
+    .category-item img {
+        height: 300px;
+    }
+
+    /* NATURE */
+    .nature-content {
+        padding: 40px 16px 80px;
+    }
+
+    /* NEW ARRIVALS */
+    .arrival-item {
+        min-width: 220px;
+    }
+
+    /* STORIES */
+    .stories-grid {
+        grid-template-columns: 1fr;
+    }
+
+    /* FOOTER */
+    .footer {
+        padding: 60px 20px 30px;
+    }
+
+    .footer-columns {
+        flex-direction: column;
+        gap: 40px;
+    }
+
+    .footer-bottom {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 40px;
+    }
+}
+
+/* ================== SMALL MOBILE ================== */
+@media (max-width: 480px) {
+
+    .hero-content h1 {
+        font-size: 24px;
+    }
+
+    .hero-content p {
+        font-size: 13px;
+    }
+
+    .category-item img {
+        height: 260px;
+    }
+
+    .nature-btn {
+        padding: 14px 60px;
+    }
+
+    .tread-btn {
+        padding: 14px 24px;
+        font-size: 11px;
+    }
+
+    .logo-text {
+        font-size: 26px;
+    }
+}
+
+/* ===== MENU OVERLAY ===== */
+.menu-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.4);
+    opacity: 0;
+    pointer-events: none;
+    transition: 0.3s;
+    z-index: 999;
+}
+
+.menu-overlay.active {
+    opacity: 1;
+    pointer-events: all;
+}
+
+/* ================== iPHONE SE ================== */
+@media (max-width: 375px) {
+
+    .hero {
+        height: auto;
+    }
+
+    .hero-image img {
+        height: 260px;
+        object-fit: cover;
+    }
+
+    .hero-content {
+        position: static;
+        transform: none;
+        padding: 24px 16px 32px;
+        color: #111;
+        text-align: center;
+    }
+
+    .icons {
+        display: none;
+    }
+
+    /* NAVBAR */
+    .navbar {
+        height: 56px;
+        padding: 0 12px;
+    }
+
+    .logo-text {
+        font-size: 22px;
+        letter-spacing: 1px;
+    }
+
+    .burger span {
+        width: 22px;
+    }
+
+    .hero-content h1 {
+        font-size: 22px;
+        line-height: 1.2;
+    }
+
+    .hero-content p {
+        font-size: 12px;
+        margin-bottom: 20px;
+    }
+
+    .hero-buttons {
+        gap: 10px;
+    }
+
+    .btn.dark {
+        padding: 12px;
+        font-size: 11px;
+    }
+
+    /* FAVORITES */
+    .favorites h2 {
+        font-size: 24px;
+    }
+
+    .product h3 {
+        font-size: 18px;
+    }
+
+    /* CATEGORY */
+    .category-item img {
+        height: 240px;
+    }
+
+    /* NATURE */
+    .nature-content h2 {
+        font-size: 24px;
+    }
+
+    .nature-content p {
+        font-size: 13px;
+    }
+
+    .nature-btn {
+        padding: 12px 40px;
+        font-size: 11px;
+    }
+
+    /* TREAD */
+    .tread-content h2 {
+        font-size: 24px;
+    }
+
+    .tread-btn {
+        padding: 12px 18px;
+        font-size: 10px;
+    }
+
+    /* STORIES */
+    .stories h2 {
+        font-size: 24px;
+    }
+
+    /* FOOTER */
+    .footer {
+        padding: 50px 14px 30px;
+    }
+
+    .footer-col h4 {
+        font-size: 11px;
+    }
+
+    .footer a {
+        font-size: 12px;
+    }
+
+    .footer-copy {
+        font-size: 10px;
+    }
+}
